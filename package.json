@@ -1,0 +1,29 @@
+{
+  "id": "vnite-plugin-guide-tab",
+  "name": "攻略",
+  "description": "在游戏详情页增加「攻略」标签页：从游戏目录里选择攻略文件，之后点开即可直接打开。",
+  "version": "1.0.0",
+  "license": "MIT",
+  "vniteVersion": "^4.0.0",
+  "main": "dist/index.js",
+  "category": "common",
+  "keywords": [
+    "vnite-plugin",
+    "guide",
+    "walkthrough",
+    "攻略",
+    "common"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+    "pack": "npm run build && npx vnite-plugin-sdk pack .",
+    "smoke": "npm run build && node scripts/smoke.cjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.1",
+    "jsdom": "^31.3.0",
+    "typescript": "^5.8.3",
+    "vnite-plugin-sdk": "^0.2.2"
+  }
+}
